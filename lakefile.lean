@@ -6,4 +6,8 @@ package AOC2026 where version := v!"0.1.0"
 
 lean_exe day1 where
   srcDir := "1"
-  root := `Main
+  root := `Day1
+
+lean_exe day2 where
+  srcDir := "2"
+  root := `Day2
