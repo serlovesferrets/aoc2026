@@ -11,3 +11,7 @@ lean_exe day1 where
 lean_exe day2 where
   srcDir := "2"
   root := `Day2
+
+lean_exe day3 where
+  srcDir := "3"
+  root := `Day3
